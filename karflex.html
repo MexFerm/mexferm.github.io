@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cryPIto | Marco Andrean</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="CSS/styles.css">
+    <link rel="icon" href="Images/favicon_io_glass/favicon.ico" type="image/x-icon">
+    <script src="JS/gallery.js" defer></script>
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <span>Observe, Deduce, Act.</span>
+            <ul>
+                <li><a href="index.html#projects">Projects</a></li>
+                <li><a href="index.html#main-top">About &amp; Contact Info</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="container">
+        <section class="project-hero">
+                <p class="project-title">PROJECT 2 // College Assignment</p>
+                <h1>KarFlex</h1>
+                <p class="project-subtitle">Vehicle Rental Service Mobile App</p>
+        </section>
+        </div>
+        <div class="container">
+        <section class="gallery" aria-label="KarFlex screenshots">
+            <button id="prev-btn" type="button" aria-label="Previous image"><img src="Images/left-arrow.svg" alt=""></button>
+            <img id="gallery-image" src="Images/KarFlex/browse-page.png" alt="KarFlex home page with the browse section">
+            <button id="next-btn" type="button" aria-label="Next image"><img src="Images/right-arrow.svg" alt=""></button>
+        </section>
+        </div>
+        <div class="container">
+        <section class="overview">
+            <div>
+                <p class="overview-label">ABOUT THE PROJECT</p>
+                <h2>Overview</h2>
+            </div>
+            <div>
+                <p class="overview-text">This is a mobile (Android) app where users can browse vehicles and rent them while also
+                    able to cancel or update their rent duration. It utilises OTP and Google Maps API.
+                    I programmed both the front-end and back-end in Android Studio, using Kotlin and .xml layout resource files.
+                </p>
+                <dl>
+                    <div>
+                        <dt>PROJECT TYPE</dt>
+                        <dd>College Assignment</dd>
+                    </div>
+                    <div>
+                        <dt>FORMAT</dt>
+                        <dd>Android application prototype</dd>
+                    </div>
+                    <div>
+                        <dt>GitHub Repository</dt>
+                        <dd><a href="https://github.com/MexFerm/KarFlex", target="_blank">https://github.com/MexFerm/KarFlex</a></dd>
+                    </div>
+                </dl>
+            </div>
+        </section>
+        </div>
+    </main>
+    <footer id="contact">
+            <div class="footer-intro">
+                <p class="in-touch">GET IN TOUCH WITH ME!</p>
+                <h2>I Always Reply.</h2>
+                <p class="need-me">Need me for projects? I'd love to hear from you.</p>
+            </div>
+            <dl class="footer-contact">
+                <div>
+                    <dt>EMAIL</dt>
+                    <dd><a href="mailto:mexferm@gmail.com">mexferm@gmail.com</a></dd>
+                </div>
+                <div>
+                    <dt>DISCORD</dt>
+                    <dd class="small-contact">geoanchora</dd>
+                </div>
+                <div>
+                    <dt>GITHUB</dt>
+                    <dd class="small-contact"><a href="https://github.com/MexFerm">MexFerm</a></dd>
+                </div>
+            </dl>
+    </footer>
+    <script>
+        const galleryImages= [
+            { src: "Images/KarFlex/browse-page.png", alt: "KarFlex browse page" },
+            { src: "Images/KarFlex/vehicle-detail-page.png", alt: "KarFlex vehicle detail page" },
+            { src: "Images/KarFlex/rental-detail-page.png", alt: "KarFlex rental detail page"},
+            { src: "Images/KarFlex/profile-page.png", alt: "KarFlex profile page" },
+            { src: "Images/KarFlex/rental-history-page.png", alt: "KarFlex rental history page" },
+            { src: "Images/KarFlex/store-location.png", alt: "KarFlex store location page" },
+            { src: "Images/KarFlex/login-page.png", alt: "KarFlex login page" },
+            { src: "Images/KarFlex/otp-page.png", alt: "KarFlex OTP page" },
+        ];
+    </script>
+    <script src="JS/gallery.js"></script>
+</body>
+</html>
