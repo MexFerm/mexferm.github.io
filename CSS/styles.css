@@ -181,6 +181,7 @@ img{
 }
 
 .card{
+    position: relative;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -189,6 +190,22 @@ img{
     border-radius: 10px;
     min-height: 288px;
     color: var(--Galaxy);
+}
+
+.card-link::after{
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+}
+
+.card:hover{
+    outline: 2px solid var(--Galaxy);
+}
+
+.card:has(.card-link:focus-visible) {
+    outline: 3px solid var(--Milky-Way);
+    outline-offset: 2px;
 }
 
 .card:first-child{
